@@ -34,7 +34,7 @@ export default function App() {
           <Hero />
           <Services />
           <About />
-          <Team /> {/* <-- 2. Add the Team component right here */}
+          <Team />
           <Contact />
         </main>
         <Footer />

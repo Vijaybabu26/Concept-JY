@@ -69,7 +69,7 @@ export default function Intro({ onComplete }) {
       
       {/* Subtle helper text / Skip Button */}
       <div className="absolute bottom-10 flex flex-col items-center text-white/60 text-xs tracking-[0.2em] uppercase z-10">
-        {!hasInteracted && <span className="mb-4 animate-pulse">Click anywhere for sound</span>}
+       
         <button 
           onClick={(e) => {
             e.stopPropagation(); // Prevents triggering the audio click

@@ -16,11 +16,11 @@ export default function Team() {
   // Employee Data
   const teamMembers = [
     {
-      name: 'Vijay Babu',
-      role: 'Founder & Lead Full Stack Developer',
-      image: vijay, // Placeholder avatar
-      bio: 'Architecting scalable web applications and driving the technical vision for Concept.jy.',
-      socials: { linkedin: '#', github: '#', twitter: '#' }
+      name: 'Ponnada Vijay Babu',
+      role: 'Founder & Lead Full Stack Java Developer',
+      image: vijay, 
+      bio: 'Architecting scalable web applications and driving technical vision using Java, Spring Boot, and ReactJS.',
+      socials: { linkedin: 'https://www.linkedin.com/in/vijay-babu-ponnada-503291287/', github: 'https://github.com/Vijaybabu26', twitter: '#' }
     },
     {
       name: 'Priya Sharma',
@@ -30,10 +30,10 @@ export default function Team() {
       socials: { linkedin: '#', github: '#', twitter: '#' }
     },
     {
-      name: 'Rahul Reddy',
-      role: 'Frontend Engineer',
-      image: 'https://i.pravatar.cc/300?img=15',
-      bio: 'Specializing in React.js and Framer Motion to bring static designs to life with smooth animations.',
+      name: 'Lova Raju',
+      role: 'SEO Developer',
+      image: 'https://i.pravatar.cc/300?img=11', // Placeholder avatar
+      bio: 'Optimizing digital presence, improving search rankings, and driving organic traffic to ensure maximum visibility.',
       socials: { linkedin: '#', github: '#', twitter: '#' }
     }
   ];
@@ -52,7 +52,7 @@ export default function Team() {
         >
           <h2 className="text-4xl font-bold mb-4">Meet The Experts</h2>
           <p className="text-gray-400 max-w-2xl mx-auto">
-            A dedicated team of developers and designers committed to transforming your ideas into powerful digital realities.
+            A dedicated team of developers, designers, and marketers committed to transforming your ideas into powerful digital realities.
           </p>
         </motion.div>
 
@@ -95,7 +95,7 @@ export default function Team() {
                   <a href={member.socials.linkedin} className="text-gray-500 hover:text-brandAccent transition-colors">
                     <FaLinkedin size={20} />
                   </a>
-                  <a href={member.socials.github} className="text-gray-500 hover:text-white transition-colors">
+                  <a href={member.socials.github} className="text-gray-500 hover:text-white transition-colors" target="_blank" rel="noopener noreferrer">
                     <FaGithub size={20} />
                   </a>
                   <a href={member.socials.twitter} className="text-gray-500 hover:text-brandPurple transition-colors">
